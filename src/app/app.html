@@ -1,0 +1,8 @@
+<h1>Aziende IT Cosenza/Rende</h1>
+<p class="sottotitolo">Cinque aziende verificate con fonte, 18 dicembre 2026. Cerca per nome, citta o tecnologia.</p>
+<input [(ngModel)]="ricerca" placeholder="Es. Angular, Rende, Big Data...">
+@for (a of filtrate; track a.nome) {
+  <app-azienda-card [azienda]="a" />
+} @empty {
+  <p class="vuoto">Nessuna azienda corrisponde alla ricerca.</p>
+}
